@@ -1,8 +1,8 @@
 {
- "key": "2bd05043",
+ "key": "86a327bf",
  "stars": 0,
- "contributions": 676,
- "repos": 6,
+ "contributions": 664,
+ "repos": 4,
  "followers": 0,
  "languages": [],
  "days": [
@@ -107,7 +107,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 6,
     "day": 11,
     "today": true
    },
@@ -120,24 +120,6 @@
  },
  "pins": [],
  "all": [
-  {
-   "name": "klydefor-web",
-   "url": "https://github.com/RUTUJEKWIELKI/klydefor-web",
-   "text": "klyde for Web – browser app for Klyde",
-   "fork": true,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "klydechat",
-   "url": "https://github.com/RUTUJEKWIELKI/klydechat",
-   "text": "The software powering Klyde",
-   "fork": true,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
   {
    "name": "ZjebOS",
    "url": "https://github.com/RUTUJEKWIELKI/ZjebOS",
