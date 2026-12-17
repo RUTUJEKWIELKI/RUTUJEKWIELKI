@@ -1,21 +1,21 @@
 {
- "key": "1a4eb9c9",
+ "key": "cf59ac70",
  "stars": 0,
- "contributions": 410,
+ "contributions": 423,
  "repos": 5,
  "followers": 0,
  "languages": [
   [
    "TypeScript",
-   5017664
+   5687678
   ],
   [
    "MDX",
-   362647
+   394179
   ],
   [
    "JavaScript",
-   244760
+   299523
   ],
   [
    "Python",
@@ -23,11 +23,11 @@
   ],
   [
    "CSS",
-   50758
+   61416
   ],
   [
    "HTML",
-   15804
+   17851
   ],
   [
    "PLpgSQL",
@@ -126,17 +126,21 @@
     "today": false
    },
    {
-    "c": 26,
+    "c": 36,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 8
  },
  "pins": [],
