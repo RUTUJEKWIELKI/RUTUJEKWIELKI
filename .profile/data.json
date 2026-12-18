@@ -1,5 +1,5 @@
 {
- "key": "bacf64a3",
+ "key": "4de31882",
  "stars": 0,
  "contributions": 431,
  "repos": 5,
@@ -133,9 +133,13 @@
    {
     "c": 11,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
