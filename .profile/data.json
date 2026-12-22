@@ -1,21 +1,21 @@
 {
- "key": "bcb56ac7",
- "stars": 0,
- "contributions": 467,
+ "key": "9e3fc72c",
+ "stars": 1,
+ "contributions": 485,
  "repos": 5,
  "followers": 0,
  "languages": [
   [
    "TypeScript",
-   6679034
+   7254349
   ],
   [
    "MDX",
-   424692
+   457233
   ],
   [
    "JavaScript",
-   303134
+   333444
   ],
   [
    "Python",
@@ -23,11 +23,11 @@
   ],
   [
    "CSS",
-   112701
+   116905
   ],
   [
    "HTML",
-   18515
+   13947
   ],
   [
    "PLpgSQL",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 19,
     "day": 22,
     "today": true
    },
@@ -142,7 +142,7 @@
    "url": "https://github.com/RUTUJEKWIELKI/blabber",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "TypeScript",
    "topics": []
   },
