@@ -1,37 +1,37 @@
 {
- "key": "f139f61e",
+ "key": "b59fc465",
  "stars": 1,
- "contributions": 680,
+ "contributions": 685,
  "repos": 5,
  "followers": 0,
  "languages": [
   [
    "TypeScript",
-   7254349
+   8579664
   ],
   [
    "MDX",
-   457233
+   474769
   ],
   [
    "JavaScript",
-   333444
-  ],
-  [
-   "Python",
-   145326
+   390070
   ],
   [
    "CSS",
-   116905
+   201722
   ],
   [
-   "HTML",
-   13947
+   "Python",
+   171109
   ],
   [
    "PLpgSQL",
-   6984
+   49735
+  ],
+  [
+   "HTML",
+   14020
   ]
  ],
  "days": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 11,
+    "c": 16,
     "day": 24,
     "today": true
    },
